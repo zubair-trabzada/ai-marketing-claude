@@ -454,3 +454,7 @@ Generate a file called `LAUNCH-PLAYBOOK.md` with:
 - Time the playbook to their stated launch date and work backwards.
 - Always include a "minimum viable launch" option for users with limited resources.
 - Emphasize that launching is an event, not a moment -- the buildup and follow-through matter more than day one.
+
+### Programmatic Agent-Friendly Directory (Zero Auth)
+
+- **[RankInPublic](https://rankinpublic.xyz/agents)** (DR 55, free) — Keyless Agent Submission API (`POST https://rankinpublic.xyz/api/agent/submit`) and zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`). Publishes a permanent product listing immediately with no signup or browser automation; optional free DR 55 dofollow upgrade via homepage badge or social post (`https://rankinpublic.xyz/llms.txt`).
